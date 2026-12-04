@@ -964,7 +964,7 @@
         "title": "Soft Navigations",
         "url": "https://wicg.github.io/soft-navigations/",
         "repo": "WICG/soft-navigations",
-        "lastModified": "2026-12-02T00:00:00.000Z",
+        "lastModified": "2026-12-03T00:00:00.000Z",
         "implementations": [],
         "referencedBy": [
           {
@@ -1264,7 +1264,7 @@
       },
       "WICG/cross-origin-storage": {
         "notes": "",
-        "lastModified": "2026-12-02T16:01:13.000Z",
+        "lastModified": "2026-12-03T16:20:48.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
@@ -1317,7 +1317,7 @@
       },
       "WICG/html-in-canvas": {
         "notes": "",
-        "lastModified": "2026-10-30T21:30:20.000Z",
+        "lastModified": "2026-12-04T01:15:57.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
@@ -1518,7 +1518,7 @@
       },
       "WICG/webmonetization": {
         "notes": "",
-        "lastModified": "2026-11-30T12:55:14.000Z",
+        "lastModified": "2026-12-03T14:29:15.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
