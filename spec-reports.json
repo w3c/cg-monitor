@@ -964,7 +964,7 @@
         "title": "Soft Navigations",
         "url": "https://wicg.github.io/soft-navigations/",
         "repo": "WICG/soft-navigations",
-        "lastModified": "2026-12-03T00:00:00.000Z",
+        "lastModified": "2026-12-04T00:00:00.000Z",
         "implementations": [],
         "referencedBy": [
           {
@@ -1518,7 +1518,7 @@
       },
       "WICG/webmonetization": {
         "notes": "",
-        "lastModified": "2026-12-03T14:29:15.000Z",
+        "lastModified": "2026-12-04T13:09:57.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
