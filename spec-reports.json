@@ -273,7 +273,12 @@
           "firefox",
           "safari"
         ],
-        "referencedBy": [],
+        "referencedBy": [
+          {
+            "url": "https://w3c.github.io/webdriver-bidi/",
+            "title": "WebDriver BiDi"
+          }
+        ],
         "linkedFrom": [
           {
             "shortname": "webapps",
@@ -964,7 +969,7 @@
         "title": "Soft Navigations",
         "url": "https://wicg.github.io/soft-navigations/",
         "repo": "WICG/soft-navigations",
-        "lastModified": "2026-12-13T00:00:00.000Z",
+        "lastModified": "2026-12-15T00:00:00.000Z",
         "implementations": [],
         "referencedBy": [
           {
@@ -1270,13 +1275,13 @@
       },
       "WICG/dbsc-sso": {
         "notes": "",
-        "lastModified": "2026-11-20T13:41:56.000Z",
+        "lastModified": "2026-12-15T15:29:34.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
       "WICG/declarative-partial-updates": {
         "notes": "",
-        "lastModified": "2026-12-14T13:25:55.000Z",
+        "lastModified": "2026-12-15T21:03:03.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
