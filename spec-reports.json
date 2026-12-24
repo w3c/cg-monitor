@@ -919,7 +919,7 @@
         "title": "Accelerated Shape Detection in Images",
         "url": "https://wicg.github.io/shape-detection-api/",
         "repo": "WICG/shape-detection-api",
-        "lastModified": "2026-11-21T00:00:00.000Z",
+        "lastModified": "2026-12-23T00:00:00.000Z",
         "implementations": [
           "chrome",
           "safari"
@@ -938,7 +938,7 @@
         "title": "Accelerated Text Detection in Images",
         "url": "https://wicg.github.io/shape-detection-api/text.html",
         "repo": "WICG/shape-detection-api",
-        "lastModified": "2026-11-21T00:00:00.000Z",
+        "lastModified": "2026-12-23T00:00:00.000Z",
         "implementations": [
           "chrome"
         ],
@@ -969,7 +969,7 @@
         "title": "Soft Navigations",
         "url": "https://wicg.github.io/soft-navigations/",
         "repo": "WICG/soft-navigations",
-        "lastModified": "2026-12-21T00:00:00.000Z",
+        "lastModified": "2026-12-23T00:00:00.000Z",
         "implementations": [],
         "referencedBy": [
           {
@@ -1245,7 +1245,7 @@
       },
       "WICG/controlled-frame": {
         "notes": "",
-        "lastModified": "2025-12-10T18:06:35.000Z",
+        "lastModified": "2026-12-24T00:26:18.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
@@ -1505,7 +1505,7 @@
       },
       "WICG/web-printing": {
         "notes": "",
-        "lastModified": "2026-02-02T22:15:06.000Z",
+        "lastModified": "2026-12-23T23:20:45.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
