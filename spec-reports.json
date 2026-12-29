@@ -919,7 +919,7 @@
         "title": "Accelerated Shape Detection in Images",
         "url": "https://wicg.github.io/shape-detection-api/",
         "repo": "WICG/shape-detection-api",
-        "lastModified": "2026-12-23T00:00:00.000Z",
+        "lastModified": "2026-12-28T00:00:00.000Z",
         "implementations": [
           "chrome",
           "safari"
@@ -938,7 +938,7 @@
         "title": "Accelerated Text Detection in Images",
         "url": "https://wicg.github.io/shape-detection-api/text.html",
         "repo": "WICG/shape-detection-api",
-        "lastModified": "2026-12-23T00:00:00.000Z",
+        "lastModified": "2026-12-28T00:00:00.000Z",
         "implementations": [
           "chrome"
         ],
@@ -1269,7 +1269,7 @@
       },
       "WICG/cross-origin-storage": {
         "notes": "",
-        "lastModified": "2026-12-21T10:39:56.000Z",
+        "lastModified": "2026-12-28T11:19:58.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
