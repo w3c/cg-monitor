@@ -919,7 +919,7 @@
         "title": "Accelerated Shape Detection in Images",
         "url": "https://wicg.github.io/shape-detection-api/",
         "repo": "WICG/shape-detection-api",
-        "lastModified": "2026-12-29T00:00:00.000Z",
+        "lastModified": "2026-12-31T00:00:00.000Z",
         "implementations": [
           "chrome",
           "safari"
@@ -938,7 +938,7 @@
         "title": "Accelerated Text Detection in Images",
         "url": "https://wicg.github.io/shape-detection-api/text.html",
         "repo": "WICG/shape-detection-api",
-        "lastModified": "2026-12-29T00:00:00.000Z",
+        "lastModified": "2026-12-31T00:00:00.000Z",
         "implementations": [
           "chrome"
         ],
@@ -1011,7 +1011,7 @@
         "title": "User-Agent Client Hints",
         "url": "https://wicg.github.io/ua-client-hints/",
         "repo": "WICG/ua-client-hints",
-        "lastModified": "2026-10-26T00:00:00.000Z",
+        "lastModified": "2026-12-30T00:00:00.000Z",
         "implementations": [
           "chrome"
         ],
@@ -1245,7 +1245,7 @@
       },
       "WICG/controlled-frame": {
         "notes": "",
-        "lastModified": "2026-12-24T00:26:18.000Z",
+        "lastModified": "2026-12-30T23:32:42.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
@@ -1351,7 +1351,7 @@
       },
       "WICG/local-network-access": {
         "notes": "",
-        "lastModified": "2026-08-07T23:28:37.000Z",
+        "lastModified": "2026-12-30T23:28:15.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
@@ -1505,7 +1505,7 @@
       },
       "WICG/web-printing": {
         "notes": "",
-        "lastModified": "2026-12-23T23:20:45.000Z",
+        "lastModified": "2026-12-30T17:59:24.000Z",
         "linkedFrom": [],
         "transition": "N/A"
       },
